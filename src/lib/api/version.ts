@@ -2,7 +2,9 @@ import { z } from 'zod';
 import type { BaseApiClient } from './client.js';
 import { version as versionSchemas } from './schemas/index.js';
 
-// shortcut: version request params are provisional config values (known-good as of 2026-12); auto-resolve from resources.assets/Lua later.
+// shortcut: channel/subChannel/announceServerId stay provisional config values
+// (observed client traffic sends channel "alpha_debug"); zoneId/buildPipe/jobName/gameVersion
+// auto-resolve from game-embedded-json when archived (see Archiver.resolveVersionApi).
 export class VersionEndpoints {
   public constructor(private readonly client: BaseApiClient) {}
 

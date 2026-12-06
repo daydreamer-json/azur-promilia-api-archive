@@ -96,9 +96,10 @@ export class Archiver {
       }
     }
 
-    // P3: version APIs (kept after the embedded-JSON step so a future
-    // jobName/zoneId auto-resolve can read the archived bootstrap JSON).
-    await this.fetchVersionApis(api, outputDir);
+    // P3: version APIs. Prefer game-embedded-json values when archived,
+    // fall back to config file values otherwise.
+    const versionApi = await this.resolveVersionApi(outputDir, launcherVersion);
+    await this.fetchVersionApis(versionApi, outputDir);
 
     // P4: YooAsset manifests (depend on version patch/getcdn history).
     try {
@@ -185,6 +186,57 @@ export class Archiver {
       throw new Error('download-cdn fetch failed');
     }
     return downloadCdn;
+  }
+
+  private async resolveVersionApi(outputDir: string, launcherVersion: string): Promise<LauncherApi> {
+    const params = await this.readEmbeddedVersionParams(outputDir);
+    if (params === undefined) {
+      logger.info('Version params source: config file (no usable game-embedded-json)');
+      return new LauncherApi(this.config, { launcherVersion });
+    }
+    logger.info(`Version params source: game-embedded-json (gameVersion=${params.gameVersion})`);
+    return new LauncherApi({ ...this.config, version: { ...this.config.version, ...params } }, { launcherVersion });
+  }
+
+  private async readEmbeddedVersionParams(outputDir: string): Promise<
+    | {
+        readonly zoneId: number;
+        readonly buildPipe: number;
+        readonly jobName: string;
+        readonly gameVersion: string;
+      }
+    | undefined
+  > {
+    // channel is intentionally not taken from the bootstrap JSON: observed
+    // client traffic sends "alpha_debug" (the JSON default "ob1.0_jp" is unused
+    // in version requests and yields a different announce feed / empty pkgUrl).
+    const latestPath = path.join(outputDir, 'api', 'launcher', EMBEDDED_JSON_CATEGORY, 'latest.json');
+    if (!(await Bun.file(latestPath).exists())) {
+      return undefined;
+    }
+    try {
+      const payload = (await Bun.file(latestPath).json()) as { readonly rsp?: Record<string, unknown> };
+      const rsp = payload.rsp ?? {};
+      const zoneId = typeof rsp['zoneId'] === 'number' ? rsp['zoneId'] : Number(rsp['zoneId']);
+      const buildPipe = typeof rsp['buildPipe'] === 'number' ? rsp['buildPipe'] : Number(rsp['buildPipe']);
+      const jobName = rsp['jobName'];
+      const gameVersion = rsp['appVersion'];
+      if (
+        !Number.isFinite(zoneId) ||
+        !Number.isFinite(buildPipe) ||
+        typeof jobName !== 'string' ||
+        jobName === '' ||
+        typeof gameVersion !== 'string' ||
+        gameVersion === ''
+      ) {
+        logger.warn('game-embedded-json has unusable version params, falling back to config');
+        return undefined;
+      }
+      return { zoneId, buildPipe, jobName, gameVersion };
+    } catch {
+      logger.warn('game-embedded-json not readable, falling back to config version params');
+      return undefined;
+    }
   }
 
   private async fetchVersionApis(api: LauncherApi, outputDir: string): Promise<void> {
