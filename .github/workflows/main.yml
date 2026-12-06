@@ -1,8 +1,9 @@
 name: Auto API update check
 permissions:
   contents: write
-'on':
+"on":
   workflow_dispatch:
+  repository_dispatch:
 jobs:
   run:
     runs-on: ubuntu-latest
