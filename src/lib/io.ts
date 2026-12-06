@@ -15,6 +15,21 @@ function sha256Hex(input: string): string {
   return createHash('sha256').update(input, 'utf8').digest('hex');
 }
 
+// Shallow omission of volatile top-level keys for diff/hash only.
+// Saved payloads keep the original object untouched.
+// Nested keys with the same name are intentionally left alone
+// (e.g. version patch `data.serverSlots.*.timestamp` is stable config time).
+export function omitKeys(value: unknown, keys: readonly string[]): unknown {
+  if (typeof value !== 'object' || value === null || Array.isArray(value) || keys.length === 0) {
+    return value;
+  }
+  const entries = Object.entries(value as Record<string, unknown>).filter(([k]) => !keys.includes(k));
+  if (entries.length === Object.keys(value as Record<string, unknown>).length) {
+    return value;
+  }
+  return Object.fromEntries(entries);
+}
+
 function historyId(): string {
   const timestamp = DateTime.utc().toFormat("yyyy-MM-dd'T'HH-mm-ss-SSS'Z'");
   return `${timestamp}-${randomBytes(4).toString('hex')}`;
@@ -25,8 +40,12 @@ export async function saveSnapshot<T>(options: {
   readonly category: string;
   readonly req: unknown;
   readonly rsp: T;
+  readonly scope?: string | undefined;
+  readonly ignoreKeys?: readonly string[] | undefined;
 }): Promise<{ readonly wrote: boolean }> {
-  const dir = path.join(options.outputDir, 'api', 'launcher', options.category);
+  const scope = options.scope ?? 'launcher';
+  const ignoreKeys = options.ignoreKeys ?? [];
+  const dir = path.join(options.outputDir, 'api', scope, options.category);
   const latestPath = path.join(dir, 'latest.json');
   const historyDir = path.join(dir, 'history');
   const indexPath = path.join(historyDir, 'index.json');
@@ -34,7 +53,7 @@ export async function saveSnapshot<T>(options: {
   const latestFile = Bun.file(latestPath);
   if (await latestFile.exists()) {
     const current = (await latestFile.json()) as { rsp: unknown };
-    if (isDeepStrictEqual(current.rsp, options.rsp)) {
+    if (isDeepStrictEqual(omitKeys(current.rsp, ignoreKeys), omitKeys(options.rsp, ignoreKeys))) {
       return { wrote: false };
     }
   }
@@ -57,10 +76,71 @@ export async function saveSnapshot<T>(options: {
     id,
     updatedAt,
     file: `history/${id}.json`,
-    hash: sha256Hex(JSON.stringify(options.rsp)),
+    hash: sha256Hex(JSON.stringify(omitKeys(options.rsp, ignoreKeys))),
   });
   index.sort((a, b) => (a.updatedAt < b.updatedAt ? -1 : a.updatedAt > b.updatedAt ? 1 : 0));
   await Bun.write(indexPath, JSON.stringify(index, null, 2));
+
+  return { wrote: true };
+}
+
+export async function saveSnapshotWithFixedId<T>(options: {
+  readonly outputDir: string;
+  readonly category: string;
+  readonly req: unknown;
+  readonly rsp: T;
+  readonly id: string;
+  readonly updatedAt: string;
+  readonly scope?: string | undefined;
+  readonly ignoreKeys?: readonly string[] | undefined;
+}): Promise<{ readonly wrote: boolean }> {
+  const scope = options.scope ?? 'launcher';
+  const ignoreKeys = options.ignoreKeys ?? [];
+  const dir = path.join(options.outputDir, 'api', scope, options.category);
+  const latestPath = path.join(dir, 'latest.json');
+  const historyDir = path.join(dir, 'history');
+  const indexPath = path.join(historyDir, 'index.json');
+  const historyPath = path.join(historyDir, `${options.id}.json`);
+
+  // Same history id means the same source generation: already archived.
+  if (await Bun.file(historyPath).exists()) {
+    return { wrote: false };
+  }
+
+  const payload = { req: options.req, rsp: options.rsp, updatedAt: options.updatedAt };
+  const payloadStr = JSON.stringify(payload, null, 2);
+  await Bun.write(historyPath, payloadStr);
+
+  const latestFile = Bun.file(latestPath);
+  let shouldUpdateLatest = true;
+  if (await latestFile.exists()) {
+    try {
+      const current = (await latestFile.json()) as { updatedAt?: unknown };
+      if (typeof current.updatedAt === 'string' && current.updatedAt > options.updatedAt) {
+        shouldUpdateLatest = false;
+      }
+    } catch {
+      shouldUpdateLatest = true;
+    }
+  }
+  if (shouldUpdateLatest) {
+    await Bun.write(latestPath, payloadStr);
+  }
+
+  const indexFile = Bun.file(indexPath);
+  const index: HistoryIndexEntry[] = (await indexFile.exists())
+    ? ((await indexFile.json()) as HistoryIndexEntry[])
+    : [];
+  if (!index.some((entry) => entry.id === options.id)) {
+    index.push({
+      id: options.id,
+      updatedAt: options.updatedAt,
+      file: `history/${options.id}.json`,
+      hash: sha256Hex(JSON.stringify(omitKeys(options.rsp, ignoreKeys))),
+    });
+    index.sort((a, b) => (a.updatedAt < b.updatedAt ? -1 : a.updatedAt > b.updatedAt ? 1 : 0));
+    await Bun.write(indexPath, JSON.stringify(index, null, 2));
+  }
 
   return { wrote: true };
 }

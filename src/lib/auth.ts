@@ -5,6 +5,14 @@ export function md5Hex(input: string): string {
   return createHash('md5').update(input, 'utf8').digest('hex');
 }
 
+export function sha256HexLower(input: string): string {
+  return createHash('sha256').update(input, 'utf8').digest('hex').toLowerCase();
+}
+
+export function buildVersionClientSign(bodyJson: string, launchKey: string): string {
+  return sha256HexLower(bodyJson + launchKey);
+}
+
 export interface AuthHeaderOptions {
   readonly gameTag: string;
   readonly version: string;
