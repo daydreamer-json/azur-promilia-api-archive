@@ -451,11 +451,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "「塗山小玉・桃色うさぎの宴」の不具合について",
+              "content": "project-3/announcement/prod/7423cae21b5faa63ead87f18f253f1b6/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 8,
+          "tabId": 1,
+          "endTime": 1798642800,
+          "id": 263,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1796569200,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1796646942
+    "timestamp": 1796653541
   },
-  "updatedAt": "2026-12-07T12:35:42.576+00:00"
+  "updatedAt": "2026-12-07T14:25:41.342+00:00"
 }
