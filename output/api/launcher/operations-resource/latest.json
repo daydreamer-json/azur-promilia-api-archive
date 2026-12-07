@@ -16,17 +16,17 @@
                 "typeLabel": "最新情報"
               },
               {
-                "link": "https://azurpromilia.jp/news/5305",
+                "link": "https://azurpromilia.jp/news/5225",
                 "publishTime": 1795684722244,
                 "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png"],
                 "title": "『アズールプロミリア』正式サービス開始！ 豪華報酬がもらえるリリース記念キャンペーンを多数実施！ ",
                 "typeLabel": "最新情報"
               },
               {
-                "link": "https://azurpromilia.jp/news/5225",
-                "publishTime": 1795684722244,
-                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png"],
-                "title": "『アズールプロミリア』正式サービス開始！ 豪華報酬がもらえるリリース記念キャンペーンを多数実施！ ",
+                "link": "https://azurpromilia.jp/news/5191",
+                "publishTime": 1795500000684,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/ecm7IYWj.png"],
+                "title": "『アズールプロミリア』事前ダウンロード開始のご案内",
                 "typeLabel": "最新情報"
               }
             ],
@@ -42,17 +42,17 @@
                 "typeLabel": "お知らせ"
               },
               {
-                "link": "https://azurpromilia.jp/news/5304",
+                "link": "https://azurpromilia.jp/news/5191",
                 "publishTime": 1795500000684,
                 "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/ecm7IYWj.png"],
                 "title": "『アズールプロミリア』事前ダウンロード開始のご案内",
                 "typeLabel": "お知らせ"
               },
               {
-                "link": "https://azurpromilia.jp/news/5191",
-                "publishTime": 1795500000684,
-                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/ecm7IYWj.png"],
-                "title": "『アズールプロミリア』事前ダウンロード開始のご案内",
+                "link": "https://azurpromilia.jp/news/5190",
+                "publishTime": 1795494600270,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/JcbbjYw_.png",
+                "title": "『アズールプロミリア』正式サービス開始に関するよくあるご質問",
                 "typeLabel": "お知らせ"
               }
             ],
@@ -60,13 +60,6 @@
           },
           {
             "rows": [
-              {
-                "link": "https://azurpromilia.jp/news/5305",
-                "publishTime": 1795684722244,
-                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png"],
-                "title": "『アズールプロミリア』正式サービス開始！ 豪華報酬がもらえるリリース記念キャンペーンを多数実施！ ",
-                "typeLabel": "ニュース"
-              },
               {
                 "link": "https://azurpromilia.jp/news/5225",
                 "publishTime": 1795684722244,
@@ -86,5 +79,5 @@
     "operations_resource_open": false,
     "time_interval": 5
   },
-  "updatedAt": "2026-12-07T17:55:41.110+00:00"
+  "updatedAt": "2026-12-07T18:00:59.524+00:00"
 }
