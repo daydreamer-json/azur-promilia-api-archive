@@ -429,11 +429,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "12月7日 アップデート完了のお知らせ",
+              "content": "project-3/announcement/prod/9c8090be4a6aed627c233433ab8fac2c/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 7,
+          "tabId": 1,
+          "endTime": 1797087600,
+          "id": 262,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1796569200,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1796568474
+    "timestamp": 1796646942
   },
-  "updatedAt": "2026-12-06T23:47:54.874+09:00"
+  "updatedAt": "2026-12-07T12:35:42.576+00:00"
 }
