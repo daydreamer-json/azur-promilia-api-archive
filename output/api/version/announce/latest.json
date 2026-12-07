@@ -473,11 +473,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "『アズールプロミリア』開発チームからのお便り",
+              "content": "project-3/announcement/prod/7be562a3c65435d98065603e88d5a756/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 5,
+          "tabId": 2,
+          "endTime": 1800889200,
+          "id": 264,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1796655600,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1796653541
+    "timestamp": 1796667938
   },
-  "updatedAt": "2026-12-07T14:25:41.342+00:00"
+  "updatedAt": "2026-12-07T18:25:39.059+00:00"
 }
