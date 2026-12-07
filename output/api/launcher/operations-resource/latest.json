@@ -11,8 +11,8 @@
               {
                 "link": "https://azurpromilia.jp/news/5306",
                 "publishTime": 1796662303667,
-                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png"],
-                "title": "『アズールプロミリア』開発者からのお便り",
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png",
+                "title": "『アズールプロミリア』開発チームからのお便り",
                 "typeLabel": "最新情報"
               },
               {
@@ -37,8 +37,8 @@
               {
                 "link": "https://azurpromilia.jp/news/5306",
                 "publishTime": 1796662303667,
-                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png"],
-                "title": "『アズールプロミリア』開発者からのお便り",
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png",
+                "title": "『アズールプロミリア』開発チームからのお便り",
                 "typeLabel": "お知らせ"
               },
               {
@@ -79,5 +79,5 @@
     "operations_resource_open": false,
     "time_interval": 5
   },
-  "updatedAt": "2026-12-07T18:00:59.524+00:00"
+  "updatedAt": "2026-12-07T18:05:38.770+00:00"
 }
