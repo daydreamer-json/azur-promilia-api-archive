@@ -1,0 +1,15 @@
+{
+  "req": {},
+  "rsp": {
+    "launcher_background_img": "https://launcher-pkg-azupro-jp.yo-star.com/prod/AZUPRO_JP/launcher_background_img/79504ecf5e9034fbe4863e6991624781.png",
+    "launcher_background_img_crc64": "6699330480446944811",
+    "config_open": true,
+    "user_agreement": "https://azurpromilia.jp/terms/user",
+    "privacy_policy": "https://azurpromilia.jp/terms/privacy",
+    "copyright_information": "© Manjuu Co., Ltd. All rights reserved. © Yostar, Inc. All rights reserved.",
+    "notice_pop_open": false,
+    "notice_content": "",
+    "exit_launcher_open": false
+  },
+  "updatedAt": "2026-11-24T21:05:51.165+09:00"
+}

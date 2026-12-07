@@ -1,0 +1,16 @@
+{
+  "req": {
+    "zoneId": 908,
+    "buildPipe": 1,
+    "channel": "alpha_debug",
+    "jobName": "P3.Daily.PC.JP.OB1.0.Release",
+    "version": "1.0.0.16"
+  },
+  "rsp": {
+    "code": 10018,
+    "message": "要求されたプリダウンロード設定情報が見つかりません",
+    "extra": "",
+    "timestamp": 1795529926
+  },
+  "updatedAt": "2026-11-24T23:18:46.000+09:00"
+}

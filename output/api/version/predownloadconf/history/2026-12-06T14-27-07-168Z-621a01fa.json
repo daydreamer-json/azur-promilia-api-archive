@@ -1,0 +1,16 @@
+{
+  "req": {
+    "zoneId": 908,
+    "buildPipe": 1,
+    "channel": "alpha_debug",
+    "jobName": "P3.Daily.PC.JP.OB1.0.Release",
+    "version": "1.0.0.16"
+  },
+  "rsp": {
+    "code": 10018,
+    "message": "未找到请求预下载配置信息",
+    "extra": "",
+    "timestamp": 1796567227
+  },
+  "updatedAt": "2026-12-06T23:27:07.168+09:00"
+}

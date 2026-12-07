@@ -1,0 +1,12 @@
+{
+  "req": {},
+  "rsp": {
+    "banner_loop": false,
+    "news_list": null,
+    "notice_list": null,
+    "operations_banner_list": [],
+    "operations_resource_open": false,
+    "time_interval": 5
+  },
+  "updatedAt": "2026-11-24T21:05:51.114+09:00"
+}

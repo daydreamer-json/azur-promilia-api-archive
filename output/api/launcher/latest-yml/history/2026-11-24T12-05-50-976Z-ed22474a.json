@@ -1,0 +1,17 @@
+{
+  "req": {},
+  "rsp": {
+    "version": "1.8.1",
+    "files": [
+      {
+        "url": "AZUPRO_JP_Gamelauncher-1.8.1-setup.exe",
+        "sha512": "qsWxceX5dylM2yiGlcTmcDbFBJ2i2Cfu1BvtaKI7EoAi7TD7X/wVOKLs+m83EP1NGkfhYhVhOyjgsDPSucDVsg==",
+        "size": 179893048
+      }
+    ],
+    "path": "AZUPRO_JP_Gamelauncher-1.8.1-setup.exe",
+    "sha512": "qsWxceX5dylM2yiGlcTmcDbFBJ2i2Cfu1BvtaKI7EoAi7TD7X/wVOKLs+m83EP1NGkfhYhVhOyjgsDPSucDVsg==",
+    "releaseDate": "2026-08-28T02:27:26.116Z"
+  },
+  "updatedAt": "2026-11-24T21:05:50.973+09:00"
+}

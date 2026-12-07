@@ -1,0 +1,21 @@
+{
+  "req": {
+    "zoneId": 908,
+    "buildPipe": 1,
+    "channel": "alpha_debug",
+    "jobName": "P3.Daily.PC.JP.OB1.0.Release",
+    "version": "1.0.0.16"
+  },
+  "rsp": {
+    "api": "GetCdnV1",
+    "code": 0,
+    "message": "OK",
+    "data": {
+      "cdn": "https://pjs-static.azurpromilia.jp/project-3/",
+      "cdnBak": ["https://pjs-static-back.azurpromilia.jp/project-3/"]
+    },
+    "extra": "",
+    "timestamp": 1796568474
+  },
+  "updatedAt": "2026-12-06T23:47:54.374+09:00"
+}

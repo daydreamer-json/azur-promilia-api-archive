@@ -1,0 +1,115 @@
+{
+  "req": {
+    "version": "1.0.2",
+    "file_path": "prod/ZIP_TEMP/AZUPRO_JP_TEMP/AZUPRO_JP-1.0.2-game.zip"
+  },
+  "rsp": {
+    "innerRegionConfig": {
+      "chs": {
+        "apiUrl": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiUrlBack": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "en": {
+        "apiUrl": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiUrlBack": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "jp": {
+        "apiUrl": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiUrlBack": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "cht": {
+        "apiUrl": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiUrlBack": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "kr": {
+        "apiUrl": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiUrlBack": "https://test-version-all-p3-cn-ob1.manjuu.com",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      }
+    },
+    "outerRegionConfig": {
+      "chs": {
+        "apiUrl": "https://version.azurpromilia.jp",
+        "apiUrlBack": "https://version-back.azurpromilia.jp",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "en": {
+        "apiUrl": "https://version.azurpromilia.jp",
+        "apiUrlBack": "https://version-back.azurpromilia.jp",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "jp": {
+        "apiUrl": "https://version.azurpromilia.jp",
+        "apiUrlBack": "https://version-back.azurpromilia.jp",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "cht": {
+        "apiUrl": "https://version.azurpromilia.jp",
+        "apiUrlBack": "https://version-back.azurpromilia.jp",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      },
+      "kr": {
+        "apiUrl": "https://version.azurpromilia.jp",
+        "apiUrlBack": "https://version-back.azurpromilia.jp",
+        "apiKey": "3ea4d2aedbb56e7e7d78d2a27faf1174",
+        "accountKey": "caf3479552372dbb77369b658c5d1784",
+        "payKey": "2b7aa6d28cfdbb4e81733942ea7d5ac6"
+      }
+    },
+    "gameId": "42",
+    "appVersion": "1.0.0.16",
+    "assetVersion": "3075915.3075915.3075915.3075915.3075915",
+    "channel": "ob1.0_jp",
+    "region": "jp",
+    "language": "jp",
+    "supportedLanguage": ["jp"],
+    "secretId": "",
+    "secretKey": "",
+    "platformAppSecret": "18a5b14f-174c-449f-b641-6df8e2dd423f",
+    "launchSecret": "abc123456",
+    "isEnableSDK": true,
+    "isInner": false,
+    "waterMaskTag": "",
+    "zoneId": "908",
+    "jobName": "P3.Daily.PC.JP.OB1.0.Release",
+    "buildPipe": "1",
+    "changeList": "3075899",
+    "versionCode": "2646520",
+    "clientTimeZoneId": "9",
+    "serviceKeyType": "live",
+    "configVersionPatch": 1,
+    "logUrl": "https://client-log.azurpromilia.jp/edge/clientlog/upload",
+    "runtimeSettingPolicy": {
+      "quality": {
+        "allowQualityChange": -1
+      },
+      "feature": {
+        "allowAccountFeature": -1,
+        "allowMultiOpen": -1
+      }
+    }
+  },
+  "updatedAt": "2026-11-26T15:35:20.319+09:00"
+}

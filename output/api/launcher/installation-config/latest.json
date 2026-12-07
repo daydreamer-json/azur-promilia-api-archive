@@ -1,0 +1,9 @@
+{
+  "req": {},
+  "rsp": {
+    "installer_background_img": "https://launcher-pkg-azupro-jp.yo-star.com/prod/AZUPRO_JP/installer_background_img/78712acf2ca472e46d5b285036bcfd22.png",
+    "installation_protocol_open": false,
+    "installation_protocol": ""
+  },
+  "updatedAt": "2026-11-24T21:05:51.146+09:00"
+}

@@ -1,0 +1,8 @@
+{
+  "req": {},
+  "rsp": {
+    "back_up_cdn": "https://launcher-pkg-azupro-jp-bk.yo-star.com",
+    "primary_cdn": "https://launcher-pkg-azupro-jp.yo-star.com"
+  },
+  "updatedAt": "2026-11-24T21:05:51.157+09:00"
+}

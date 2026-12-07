@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1.0.1",
+    "updatedAt": "2026-11-24T21:05:51.352+09:00",
+    "file": "history/1.0.1.json",
+    "hash": "bb78b7c9ff447b12c31959a9899a29416b52790c5a82ff48a72a1f5a8fb9fed2"
+  },
+  {
+    "id": "1.0.2",
+    "updatedAt": "2026-11-26T15:35:20.319+09:00",
+    "file": "history/1.0.2.json",
+    "hash": "bb78b7c9ff447b12c31959a9899a29416b52790c5a82ff48a72a1f5a8fb9fed2"
+  }
+]

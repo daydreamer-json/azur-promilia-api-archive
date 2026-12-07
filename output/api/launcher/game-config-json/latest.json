@@ -1,0 +1,10 @@
+{
+  "req": {
+    "version": "1.0.2",
+    "file_path": "prod/ZIP_TEMP/AZUPRO_JP_TEMP/AZUPRO_JP-1.0.2-game.zip"
+  },
+  "rsp": {
+    "url": "https://launcher-pkg-azupro-jp.yo-star.com/zip_online_config_json/1.0.27KIHVcl3.json"
+  },
+  "updatedAt": "2026-11-26T15:35:20.599+09:00"
+}
