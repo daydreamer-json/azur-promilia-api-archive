@@ -1,0 +1,83 @@
+{
+  "req": {},
+  "rsp": {
+    "banner_loop": false,
+    "news_list": {
+      "code": 0,
+      "data": {
+        "news": [
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5306",
+                "publishTime": 1796662303667,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png",
+                "title": "開発チームからのお便り",
+                "typeLabel": "最新情報"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5225",
+                "publishTime": 1795684722244,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png",
+                "title": "正式サービス開始！ 豪華報酬がもらえるリリース記念キャンペーンを多数実施！ ",
+                "typeLabel": "最新情報"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5191",
+                "publishTime": 1795500000684,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/ecm7IYWj.png",
+                "title": "事前ダウンロード開始のご案内",
+                "typeLabel": "最新情報"
+              }
+            ],
+            "typeLabel": "最新情報"
+          },
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5306",
+                "publishTime": 1796662303667,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png",
+                "title": "開発チームからのお便り",
+                "typeLabel": "お知らせ"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5191",
+                "publishTime": 1795500000684,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/ecm7IYWj.png",
+                "title": "事前ダウンロード開始のご案内",
+                "typeLabel": "お知らせ"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5190",
+                "publishTime": 1795494600270,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/JcbbjYw_.png",
+                "title": "正式サービス開始に関するよくあるご質問",
+                "typeLabel": "お知らせ"
+              }
+            ],
+            "typeLabel": "お知らせ"
+          },
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5225",
+                "publishTime": 1795684722244,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png",
+                "title": "正式サービス開始！ 豪華報酬がもらえるリリース記念キャンペーンを多数実施！ ",
+                "typeLabel": "ニュース"
+              }
+            ],
+            "typeLabel": "ニュース"
+          }
+        ]
+      },
+      "message": "ok"
+    },
+    "notice_list": null,
+    "operations_banner_list": [],
+    "operations_resource_open": false,
+    "time_interval": 5
+  },
+  "updatedAt": "2026-12-08T11:35:33.295+00:00"
+}
