@@ -1,0 +1,61 @@
+{
+  "req": {
+    "zoneId": 908,
+    "buildPipe": 1,
+    "channel": "alpha_debug",
+    "jobName": "P3.Daily.PC.JP.OB1.0.Release",
+    "version": "1.0.0.16"
+  },
+  "rsp": {
+    "api": "PatchV1",
+    "code": 0,
+    "message": "OK",
+    "data": {
+      "status": 4,
+      "pkgUrl": "https://azurpromilia.jp/PCdownload",
+      "zoneId": 908,
+      "buildPipe": 1,
+      "jobName": "P3.Daily.PC.JP.OB1.0.Release",
+      "version": "1.0.0.16",
+      "waterMark": {
+        "accessKeyId": "",
+        "accessKeySecret": "",
+        "url": "\u000b\u0014\tG\u000bE\u000b\r\u001f@ZV2j0),"
+      },
+      "serverSlots": {
+        "releaseServer": {
+          "serverInfo": [
+            {
+              "name": "prd",
+              "type": 4,
+              "addr": "gate1.azurpromilia.jp",
+              "port": 32001,
+              "bakGate": "[{\"addr\":\"gate2.azurpromilia.jp\",\"port\":32001},{\"addr\":\"gate3.azurpromilia.jp\",\"port\":32001},{\"addr\":\"gate4.azurpromilia.jp\",\"port\":32001}]",
+              "state": 0,
+              "version": "",
+              "tag": "2001",
+              "tls": false,
+              "desc": "2001-2026-11-26 10:00:03.444117796 +0900 JST m=+131601.249837126\n",
+              "timestamp": 1795654803,
+              "pay": "",
+              "id": 9362,
+              "zoneId": 908,
+              "clientLog": "https://client-log.azurpromilia.jp/edge/clientlog/upload",
+              "clientLogBurst": "1,2,500",
+              "hotTag": 1
+            }
+          ]
+        }
+      },
+      "hotSlots": {
+        "releaseHot": "3075915.3421686.3421686.3421686.3421686"
+      },
+      "returnAll": 0,
+      "isWhite": 0,
+      "isForceHot": false
+    },
+    "extra": "",
+    "timestamp": 1796743851
+  },
+  "updatedAt": "2026-12-08T15:30:51.829+00:00"
+}
