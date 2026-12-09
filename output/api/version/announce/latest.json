@@ -389,28 +389,6 @@
         {
           "meta": [
             {
-              "title": "「プロフィールカード」の一部機能の再開とお詫びの配布について",
-              "content": "project-3/announcement/prod/5b582c1d744f8b7518f006480c9c663f/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 6,
-          "tabId": 1,
-          "endTime": 1796828400,
-          "id": 259,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1796137200,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "イベント「キボ偵察隊」",
               "content": "project-3/announcement/prod/ff78a77c17b36bf3daced3424b2891a2/index.html",
               "language": "jp"
@@ -521,7 +499,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1796747462
+    "timestamp": 1796828464
   },
-  "updatedAt": "2026-12-08T16:31:02.302+00:00"
+  "updatedAt": "2026-12-09T15:01:04.871+00:00"
 }
