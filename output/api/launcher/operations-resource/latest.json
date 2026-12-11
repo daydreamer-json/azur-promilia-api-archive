@@ -9,6 +9,13 @@
           {
             "rows": [
               {
+                "link": "https://azurpromilia.jp/news/5336",
+                "publishTime": 1796979300703,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/9C8oFFTM.jpg"],
+                "title": "リリースを記念したオフラインイベントが池袋で開催！",
+                "typeLabel": "最新情報"
+              },
+              {
                 "link": "https://azurpromilia.jp/news/5306",
                 "publishTime": 1796662303667,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png",
@@ -20,13 +27,6 @@
                 "publishTime": 1795684722244,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png",
                 "title": "正式サービス開始！ 豪華報酬がもらえるリリース記念キャンペーンを多数実施！ ",
-                "typeLabel": "最新情報"
-              },
-              {
-                "link": "https://azurpromilia.jp/news/5191",
-                "publishTime": 1795500000684,
-                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/ecm7IYWj.png",
-                "title": "事前ダウンロード開始のご案内",
                 "typeLabel": "最新情報"
               }
             ],
@@ -69,6 +69,18 @@
               }
             ],
             "typeLabel": "ニュース"
+          },
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5336",
+                "publishTime": 1796979300703,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/9C8oFFTM.jpg"],
+                "title": "リリースを記念したオフラインイベントが池袋で開催！",
+                "typeLabel": "イベント"
+              }
+            ],
+            "typeLabel": "イベント"
           }
         ]
       },
@@ -79,5 +91,5 @@
     "operations_resource_open": false,
     "time_interval": 5
   },
-  "updatedAt": "2026-12-08T11:35:33.295+00:00"
+  "updatedAt": "2026-12-11T08:55:34.143+00:00"
 }
