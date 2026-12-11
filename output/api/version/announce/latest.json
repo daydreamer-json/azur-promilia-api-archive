@@ -495,11 +495,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "一部スキルの修正とお詫び",
+              "content": "project-3/announcement/prod/470bd6bf8f684dab06b23fa8efe38509/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 9,
+          "tabId": 1,
+          "endTime": 1799110800,
+          "id": 266,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1796914800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1796828464
+    "timestamp": 1796983532
   },
-  "updatedAt": "2026-12-09T15:01:04.871+00:00"
+  "updatedAt": "2026-12-11T10:05:32.980+00:00"
 }
