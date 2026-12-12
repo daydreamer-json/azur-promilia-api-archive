@@ -28,7 +28,8 @@ The following APIs are currently being monitored:
   - `POST /version/client/v1_0/predownloadconf`
 - Raw
   - Game file manifest (`zip_online_config_json/*.json`)
-  - Launcher background images
+  - Launcher images referenced from `operations-resource` / `base-config` / `installation-config` history
+  - Announcement HTML (`project-3/announcement/prod/*/index.html`) and images referenced from it
   - YooAsset manifests (`.hash` + `.bytes` + `.version`, parsed `.bytes.json.zst`)
 - Derived
   - Bootstrap JSON (`api/launcher/game-embedded-json/`, one file per game version: `history/<version>.json`)

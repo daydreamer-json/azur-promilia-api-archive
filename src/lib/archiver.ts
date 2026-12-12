@@ -5,6 +5,7 @@ import { DateTime } from 'luxon';
 import PQueue from 'p-queue';
 import ky from 'ky';
 import { LauncherApi } from './api/index.js';
+import { fetchLauncherRawAssets } from './api/launcherAssets.js';
 import { extractEmbeddedJson } from './api/embeddedJson.js';
 import { fetchYooAssetManifests } from './api/yooasset.js';
 import { convertYooAssetManifests } from './api/yooassetManifest.js';
@@ -64,7 +65,7 @@ export class Archiver {
     await this.saveLatestYml(outputDir, latestYml.raw, latestYml.parsed, latestYml.url);
 
     // P1: launcher APIs, then every game-config generation's manifest.
-    const downloadCdn = await this.fetchLauncherApis(api, outputDir, rawOptions);
+    const downloadCdn = await this.fetchLauncherApis(api, outputDir);
 
     const gameConfig = await api.launcher.getGameConfig();
     const gameWrote = await saveSnapshot({ outputDir, category: 'game-config', req: {}, rsp: gameConfig });
@@ -101,6 +102,19 @@ export class Archiver {
     const versionApi = await this.resolveVersionApi(outputDir, launcherVersion);
     await this.fetchVersionApis(versionApi, outputDir);
 
+    // P3b: launcher/announcement raw assets referenced from history.
+    try {
+      const assetStats = await fetchLauncherRawAssets(outputDir, {
+        ...rawOptions,
+        concurrency: this.config.threadCount.network,
+      });
+      logger.info(
+        `Fetched launcher raw assets (targets=${assetStats.attempted} wrote=${assetStats.wrote} failed=${assetStats.failed})`,
+      );
+    } catch (error) {
+      logger.warn('Launcher raw asset fetch failed, skipping:', error);
+    }
+
     // P4: YooAsset manifests (depend on version patch/getcdn history).
     try {
       const yooStats = await fetchYooAssetManifests(outputDir, {
@@ -126,11 +140,7 @@ export class Archiver {
     }
   }
 
-  private async fetchLauncherApis(
-    api: LauncherApi,
-    outputDir: string,
-    rawOptions: RawOptions,
-  ): Promise<launcherSchemas.DownloadCdn> {
+  private async fetchLauncherApis(api: LauncherApi, outputDir: string): Promise<launcherSchemas.DownloadCdn> {
     let downloadCdn: launcherSchemas.DownloadCdn | undefined;
     const tasks: Array<() => Promise<void>> = [
       async () => {
@@ -142,10 +152,6 @@ export class Archiver {
         const rsp = await api.launcher.getBaseConfig();
         const { wrote } = await saveSnapshot({ outputDir, category: 'base-config', req: {}, rsp });
         logger.info(`Fetched base-config (wrote=${wrote})`);
-        if (rsp.launcher_background_img !== '') {
-          const dl = await downloadRawFile(rsp.launcher_background_img, outputDir, rawOptions);
-          logger.info(`Background image raw (wrote=${dl.isWrote})`);
-        }
       },
       async () => {
         const rsp = await api.launcher.getOperationsResource();
@@ -162,10 +168,6 @@ export class Archiver {
           const rsp = await api.launcher.getInstallationConfig();
           const { wrote } = await saveSnapshot({ outputDir, category: 'installation-config', req: {}, rsp });
           logger.info(`Fetched installation-config (wrote=${wrote})`);
-          if (typeof rsp.installer_background_img === 'string' && rsp.installer_background_img !== '') {
-            const dl = await downloadRawFile(rsp.installer_background_img, outputDir, rawOptions);
-            logger.info(`Installer background raw (wrote=${dl.isWrote})`);
-          }
         } catch (error) {
           logger.warn('installation-config trial request failed, skipping:', error);
         }

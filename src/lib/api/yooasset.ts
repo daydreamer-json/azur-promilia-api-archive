@@ -83,7 +83,7 @@ function isHttpUrl(value: string): boolean {
   return value.startsWith('http://') || value.startsWith('https://');
 }
 
-async function readSnapshots(historyDir: string, scopeDir: string): Promise<unknown[]> {
+export async function readSnapshots(historyDir: string, scopeDir: string): Promise<unknown[]> {
   let entries: readonly string[];
   try {
     entries = await readdir(historyDir);
