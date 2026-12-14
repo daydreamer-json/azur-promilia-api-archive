@@ -9,10 +9,16 @@
           {
             "rows": [
               {
+                "link": "https://azurpromilia.jp/news/5341",
+                "publishTime": 1797191999157,
+                "title": "12月17日 アップデートに伴うメンテナンスのお知らせ",
+                "typeLabel": "最新情報"
+              },
+              {
                 "link": "https://azurpromilia.jp/news/5337",
                 "publishTime": 1796983200873,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/ZU5yCoK_.png",
-                "title": "一部スキルの修正とお詫び",
+                "title": "【12/14追記】一部スキルの修正とお詫び",
                 "typeLabel": "最新情報"
               },
               {
@@ -21,13 +27,6 @@
                 "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/9C8oFFTM.jpg"],
                 "title": "リリースを記念したオフラインイベントが池袋で開催！",
                 "typeLabel": "最新情報"
-              },
-              {
-                "link": "https://azurpromilia.jp/news/5306",
-                "publishTime": 1796662303667,
-                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png",
-                "title": "開発チームからのお便り",
-                "typeLabel": "最新情報"
               }
             ],
             "typeLabel": "最新情報"
@@ -35,10 +34,16 @@
           {
             "rows": [
               {
+                "link": "https://azurpromilia.jp/news/5341",
+                "publishTime": 1797191999157,
+                "title": "12月17日 アップデートに伴うメンテナンスのお知らせ",
+                "typeLabel": "お知らせ"
+              },
+              {
                 "link": "https://azurpromilia.jp/news/5337",
                 "publishTime": 1796983200873,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/ZU5yCoK_.png",
-                "title": "一部スキルの修正とお詫び",
+                "title": "【12/14追記】一部スキルの修正とお詫び",
                 "typeLabel": "お知らせ"
               },
               {
@@ -46,13 +51,6 @@
                 "publishTime": 1796662303667,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/3ygGeLjy.png",
                 "title": "開発チームからのお便り",
-                "typeLabel": "お知らせ"
-              },
-              {
-                "link": "https://azurpromilia.jp/news/5191",
-                "publishTime": 1795500000684,
-                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/23/ecm7IYWj.png",
-                "title": "事前ダウンロード開始のご案内",
                 "typeLabel": "お知らせ"
               }
             ],
@@ -91,5 +89,5 @@
     "operations_resource_open": false,
     "time_interval": 5
   },
-  "updatedAt": "2026-12-11T10:05:31.616+00:00"
+  "updatedAt": "2026-12-14T12:05:33.618+00:00"
 }
