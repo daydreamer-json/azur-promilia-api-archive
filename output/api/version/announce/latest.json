@@ -495,11 +495,55 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「朝露の贈りもの」",
+              "content": "project-3/announcement/prod/8f4ba796dc89d501223962852cd5661e/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 14,
+          "tabId": 0,
+          "endTime": 1799092799,
+          "id": 268,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797174000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "12月17日 アップデートに伴うメンテナンスのお知らせ",
+              "content": "project-3/announcement/prod/8b5e951b3a862b78b8a09f8728101a98/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 9,
+          "tabId": 1,
+          "endTime": 1799074800,
+          "id": 267,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797174000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1797087654
+    "timestamp": 1797235837
   },
-  "updatedAt": "2026-12-12T15:00:54.994+00:00"
+  "updatedAt": "2026-12-14T08:10:37.513+00:00"
 }
