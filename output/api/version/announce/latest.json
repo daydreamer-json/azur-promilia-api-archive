@@ -477,8 +477,8 @@
         {
           "meta": [
             {
-              "title": "一部スキルの修正とお詫び",
-              "content": "project-3/announcement/prod/470bd6bf8f684dab06b23fa8efe38509/index.html",
+              "title": "【12/14追記】一部スキルの修正とお詫び",
+              "content": "project-3/announcement/prod/98123a275b67bb627c3c792516ff5afb/index.html",
               "language": "jp"
             }
           ],
@@ -522,7 +522,7 @@
           "meta": [
             {
               "title": "12月17日 アップデートに伴うメンテナンスのお知らせ",
-              "content": "project-3/announcement/prod/135cfa198a1eadb1a4639107fa546fca/index.html",
+              "content": "project-3/announcement/prod/58302da08c91fc20ac0924e8c1d2ba4c/index.html",
               "language": "jp"
             }
           ],
@@ -543,7 +543,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1797237336
+    "timestamp": 1797250539
   },
-  "updatedAt": "2026-12-14T08:35:36.295+00:00"
+  "updatedAt": "2026-12-14T12:15:39.483+00:00"
 }
