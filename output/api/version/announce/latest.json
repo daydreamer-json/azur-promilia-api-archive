@@ -37,50 +37,6 @@
         {
           "meta": [
             {
-              "title": "星弦の観測「桃花の契り」",
-              "content": "project-3/announcement/prod/ec4c698e8c0335131d63711a2a307fee/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 12,
-          "tabId": 0,
-          "endTime": 1797451200,
-          "id": 239,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1795446000,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
-              "title": "絆心の観測「花霞を胸に」",
-              "content": "project-3/announcement/prod/6de918ddad8104f5b882099da0373dc0/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 11,
-          "tabId": 0,
-          "endTime": 1797451200,
-          "id": 240,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1795446000,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "イベント「花逢ひの縁契りて」",
               "content": "project-3/announcement/prod/8ec25ca5b39b72827149d0bf9ca93d14/index.html",
               "language": "jp"
@@ -389,28 +345,6 @@
         {
           "meta": [
             {
-              "title": "イベント「キボ偵察隊」",
-              "content": "project-3/announcement/prod/ff78a77c17b36bf3daced3424b2891a2/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 13,
-          "tabId": 0,
-          "endTime": 1797451199,
-          "id": 261,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1796241600,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "「塗山小玉・桃色うさぎの宴」の不具合について",
               "content": "project-3/announcement/prod/7423cae21b5faa63ead87f18f253f1b6/index.html",
               "language": "jp"
@@ -543,7 +477,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1797250838
+    "timestamp": 1797451257
   },
-  "updatedAt": "2026-12-14T12:20:39.061+00:00"
+  "updatedAt": "2026-12-16T20:00:57.593+00:00"
 }
