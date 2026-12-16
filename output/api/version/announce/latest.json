@@ -456,7 +456,7 @@
           "meta": [
             {
               "title": "12月17日 アップデートに伴うメンテナンスのお知らせ",
-              "content": "project-3/announcement/prod/962e7d921188f1458a6193f536dfe486/index.html",
+              "content": "project-3/announcement/prod/28af3ef7e5394a523ac2db434a22eabd/index.html",
               "language": "jp"
             }
           ],
@@ -468,7 +468,7 @@
           "type": 1,
           "jumpId": "",
           "hide": false,
-          "showPosition": 0,
+          "showPosition": 2,
           "publishTime": 1797174000,
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
@@ -498,7 +498,7 @@
       }
     },
     "extra": "",
-    "timestamp": 1797458455
+    "timestamp": 1797461734
   },
-  "updatedAt": "2026-12-16T22:00:55.593+00:00"
+  "updatedAt": "2026-12-16T22:55:34.311+00:00"
 }
