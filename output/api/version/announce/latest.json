@@ -474,10 +474,31 @@
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
         }
-      ]
+      ],
+      "gateway": {
+        "meta": [
+          {
+            "title": "サーバーメンテナンス中",
+            "content": "project-3/announcement/prod/6157030700fefd79c29a24a932acc7f8/index.html",
+            "language": "jp"
+          }
+        ],
+        "name": "正式服",
+        "orderId": 1,
+        "tabId": 0,
+        "endTime": 1797476400,
+        "id": 78,
+        "type": 1,
+        "jumpId": "",
+        "hide": false,
+        "showPosition": 0,
+        "publishTime": 1797458400,
+        "deviceType": [1, 2, 3, 4, 5, 6],
+        "announceType": 1
+      }
     },
     "extra": "",
-    "timestamp": 1797451257
+    "timestamp": 1797458455
   },
-  "updatedAt": "2026-12-16T20:00:57.593+00:00"
+  "updatedAt": "2026-12-16T22:00:55.593+00:00"
 }

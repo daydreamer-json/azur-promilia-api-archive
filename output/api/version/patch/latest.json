@@ -31,12 +31,12 @@
               "addr": "gate1.azurpromilia.jp",
               "port": 32001,
               "bakGate": "[{\"addr\":\"gate2.azurpromilia.jp\",\"port\":32001},{\"addr\":\"gate3.azurpromilia.jp\",\"port\":32001},{\"addr\":\"gate4.azurpromilia.jp\",\"port\":32001}]",
-              "state": 0,
+              "state": 1,
               "version": "",
               "tag": "2001",
               "tls": false,
-              "desc": "2001-2026-11-26 10:00:03.444117796 +0900 JST m=+131601.249837126\n",
-              "timestamp": 1795654803,
+              "desc": "2001-2026-12-17 07:00:01.963784871 +0900 JST m=+654226.323395226\n",
+              "timestamp": 1797458401,
               "pay": "",
               "id": 9362,
               "zoneId": 908,
@@ -55,7 +55,7 @@
       "isForceHot": false
     },
     "extra": "",
-    "timestamp": 1796743851
+    "timestamp": 1797458455
   },
-  "updatedAt": "2026-12-08T15:30:51.829+00:00"
+  "updatedAt": "2026-12-16T22:00:55.206+00:00"
 }
