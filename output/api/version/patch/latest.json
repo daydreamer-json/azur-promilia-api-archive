@@ -31,18 +31,18 @@
               "addr": "gate1.azurpromilia.jp",
               "port": 32001,
               "bakGate": "[{\"addr\":\"gate2.azurpromilia.jp\",\"port\":32001},{\"addr\":\"gate3.azurpromilia.jp\",\"port\":32001},{\"addr\":\"gate4.azurpromilia.jp\",\"port\":32001}]",
-              "state": 1,
+              "state": 0,
               "version": "",
               "tag": "2001",
               "tls": false,
-              "desc": "2001-2026-12-17 07:00:01.963784871 +0900 JST m=+654226.323395226\n",
-              "timestamp": 1797458401,
+              "desc": "2001-2026-12-17 11:40:15.647461925 +0900 JST m=+14674.975619795\n",
+              "timestamp": 1797475215,
               "pay": "",
               "id": 9362,
               "zoneId": 908,
               "clientLog": "https://client-log.azurpromilia.jp/edge/clientlog/upload",
               "clientLogBurst": "1,2,500",
-              "hotTag": 1
+              "hotTag": 2
             }
           ]
         }
@@ -55,7 +55,7 @@
       "isForceHot": false
     },
     "extra": "",
-    "timestamp": 1797465940
+    "timestamp": 1797475239
   },
-  "updatedAt": "2026-12-17T00:05:40.339+00:00"
+  "updatedAt": "2026-12-17T02:40:39.125+00:00"
 }
