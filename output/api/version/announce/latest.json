@@ -583,11 +583,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "「刃鳴散る！狩猟の祭典」に関する不具合について",
+              "content": "project-3/announcement/prod/fcd29823b0a7686cd40c22024dc209ac/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 11,
+          "tabId": 1,
+          "endTime": 1797606000,
+          "id": 275,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797433200,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1797476456
+    "timestamp": 1797489640
   },
-  "updatedAt": "2026-12-17T03:00:56.967+00:00"
+  "updatedAt": "2026-12-17T06:40:40.937+00:00"
 }
