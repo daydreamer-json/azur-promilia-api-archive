@@ -473,6 +473,116 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "星弦の観測「焔心を秘めし刀」",
+              "content": "project-3/announcement/prod/d9b07259914bf4ab37ab51d8ad6d6aa4/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 18,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 269,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "絆心の観測「孤剣は鞘へ」",
+              "content": "project-3/announcement/prod/a9863bf8409847e7d7477922e55858e2/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 17,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 270,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "ショップ新商品（12月17日）",
+              "content": "project-3/announcement/prod/7b1a22363bc65de3ce5634db380cca50/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 16,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 271,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「刃鳴散る！狩猟の祭典」",
+              "content": "project-3/announcement/prod/383e6a7778100ff39cd0758559088809/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 15,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 272,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「御霊の戦歌」",
+              "content": "project-3/announcement/prod/8952f145f71d08e3ddd521d6fa5cf9b7/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 14,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 273,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ],
       "gateway": {
@@ -498,7 +608,7 @@
       }
     },
     "extra": "",
-    "timestamp": 1797461734
+    "timestamp": 1797467448
   },
-  "updatedAt": "2026-12-16T22:55:34.311+00:00"
+  "updatedAt": "2026-12-17T00:30:48.588+00:00"
 }
