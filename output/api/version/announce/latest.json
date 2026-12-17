@@ -455,28 +455,6 @@
         {
           "meta": [
             {
-              "title": "12月17日 アップデートに伴うメンテナンスのお知らせ",
-              "content": "project-3/announcement/prod/28af3ef7e5394a523ac2db434a22eabd/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 9,
-          "tabId": 1,
-          "endTime": 1799074800,
-          "id": 267,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 2,
-          "publishTime": 1797174000,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "星弦の観測「焔心を秘めし刀」",
               "content": "project-3/announcement/prod/d9b07259914bf4ab37ab51d8ad6d6aa4/index.html",
               "language": "jp"
@@ -583,6 +561,28 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "12月17日メンテナンス終了および追加の更新内容のお知らせ",
+              "content": "project-3/announcement/prod/beac2aa67300fb48728af2a0ab916342/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 10,
+          "tabId": 1,
+          "endTime": 1799092799,
+          "id": 274,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 2,
+          "publishTime": 1797433200,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ],
       "gateway": {
@@ -608,7 +608,7 @@
       }
     },
     "extra": "",
-    "timestamp": 1797467448
+    "timestamp": 1797475541
   },
-  "updatedAt": "2026-12-17T00:30:48.588+00:00"
+  "updatedAt": "2026-12-17T02:45:41.744+00:00"
 }
