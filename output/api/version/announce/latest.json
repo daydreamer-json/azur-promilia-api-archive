@@ -389,28 +389,6 @@
         {
           "meta": [
             {
-              "title": "12月8日 アップデート完了のお知らせ",
-              "content": "project-3/announcement/prod/56692e43b83324314123c9ca0df9d6eb/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 8,
-          "tabId": 1,
-          "endTime": 1797519600,
-          "id": 265,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1796655600,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "【12/14追記】一部スキルの修正とお詫び",
               "content": "project-3/announcement/prod/98123a275b67bb627c3c792516ff5afb/index.html",
               "language": "jp"
@@ -609,7 +587,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1797506452
+    "timestamp": 1797519666
   },
-  "updatedAt": "2026-12-17T11:20:53.053+00:00"
+  "updatedAt": "2026-12-17T15:01:07.046+00:00"
 }
