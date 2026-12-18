@@ -323,28 +323,6 @@
         {
           "meta": [
             {
-              "title": "12月2日 アップデート完了のお知らせ",
-              "content": "project-3/announcement/prod/50738a31db0123fe35842103f49a8d7d/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 5,
-          "tabId": 1,
-          "endTime": 1798815599,
-          "id": 260,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1796137200,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "「塗山小玉・桃色うさぎの宴」の不具合について",
               "content": "project-3/announcement/prod/7423cae21b5faa63ead87f18f253f1b6/index.html",
               "language": "jp"
@@ -587,7 +565,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1797519666
+    "timestamp": 1797574268
   },
-  "updatedAt": "2026-12-17T15:01:07.046+00:00"
+  "updatedAt": "2026-12-18T06:11:08.645+00:00"
 }
