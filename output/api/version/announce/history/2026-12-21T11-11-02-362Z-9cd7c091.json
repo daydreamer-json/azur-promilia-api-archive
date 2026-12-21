@@ -1,0 +1,571 @@
+{
+  "req": {
+    "zoneId": 908,
+    "serverId": 9362,
+    "channel": "alpha_debug",
+    "buildPipe": 1,
+    "subChannel": ""
+  },
+  "rsp": {
+    "api": "AnnounceV1",
+    "code": 0,
+    "message": "OK",
+    "data": {
+      "infos": [
+        {
+          "meta": [
+            {
+              "title": "Yostar ID連携特典",
+              "content": "project-3/announcement/prod/e8776118a79681e91809078fc53e9f2d/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 1,
+          "tabId": 2,
+          "endTime": 4102326000,
+          "id": 236,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1793458800,
+          "deviceType": [1, 2, 3, 4],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「花逢ひの縁契りて」",
+              "content": "project-3/announcement/prod/8ec25ca5b39b72827149d0bf9ca93d14/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 10,
+          "tabId": 0,
+          "endTime": 1799092800,
+          "id": 241,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "ショップ新商品（11月26日）",
+              "content": "project-3/announcement/prod/b86ef4c124ea51f1ff0d0ef23067a928/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 9,
+          "tabId": 0,
+          "endTime": 1801080000,
+          "id": 242,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "初心者観測「始源の観測」",
+              "content": "project-3/announcement/prod/bb8cb0e48b7117335419a25fb7e136c8/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 8,
+          "tabId": 0,
+          "endTime": 4102326000,
+          "id": 243,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「原初の星灯り」",
+              "content": "project-3/announcement/prod/9171447e4c8d3f977d163c573e8f9de6/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 7,
+          "tabId": 0,
+          "endTime": 4102326000,
+          "id": 244,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「芽吹きの旅路」",
+              "content": "project-3/announcement/prod/061b16336685b656ad08a476354d9dd4/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 6,
+          "tabId": 0,
+          "endTime": 4102326000,
+          "id": 245,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「小さな侠客育成」",
+              "content": "project-3/announcement/prod/8b6a3b9b8a6b9ae180c5d6bfe5b245f1/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 5,
+          "tabId": 0,
+          "endTime": 4102326000,
+          "id": 246,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「夕霞を追いかけて」",
+              "content": "project-3/announcement/prod/ba84152aeb3f4a7790c0bbe81001412f/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 4,
+          "tabId": 0,
+          "endTime": 4102326000,
+          "id": 247,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「星旅の記録・旅立ち」",
+              "content": "project-3/announcement/prod/e9f4c7d2865eaf0f6e6bec31c104a63f/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 3,
+          "tabId": 0,
+          "endTime": 4102326000,
+          "id": 248,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「星海の贈りもの」",
+              "content": "project-3/announcement/prod/4791ac70c1cf2823020d959b60683010/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 2,
+          "tabId": 0,
+          "endTime": 4102326000,
+          "id": 249,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「星降る旅行記」",
+              "content": "project-3/announcement/prod/74e351d3590614ce4dabd5632f38aefc/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 1,
+          "tabId": 0,
+          "endTime": 1799092800,
+          "id": 250,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "公式アカウント",
+              "content": "project-3/announcement/prod/32180ed1c7cacd76fdf6b59b04212212/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 1,
+          "tabId": 2,
+          "endTime": 4102326000,
+          "id": 251,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "アンケート",
+              "content": "project-3/announcement/prod/8d237051a85e8cc68fbcfc7a3cb9060b/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 3,
+          "tabId": 2,
+          "endTime": 4102326000,
+          "id": 252,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795446000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "『アズールプロミリア』感謝の贈り物",
+              "content": "project-3/announcement/prod/976cbc5331a490928e32dd1e6d3e8bf5/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 4,
+          "tabId": 2,
+          "endTime": 1799110800,
+          "id": 254,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1795705200,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "「塗山小玉・桃色うさぎの宴」の不具合について",
+              "content": "project-3/announcement/prod/7423cae21b5faa63ead87f18f253f1b6/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 8,
+          "tabId": 1,
+          "endTime": 1798642800,
+          "id": 263,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1796569200,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "『アズールプロミリア』開発チームからのお便り",
+              "content": "project-3/announcement/prod/c83ca0876c7917e7030b04b00864522e/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 5,
+          "tabId": 2,
+          "endTime": 1800889200,
+          "id": 264,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1796655600,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "【12/14追記】一部スキルの修正とお詫び",
+              "content": "project-3/announcement/prod/98123a275b67bb627c3c792516ff5afb/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 9,
+          "tabId": 1,
+          "endTime": 1799110800,
+          "id": 266,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1796914800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「朝露の贈りもの」",
+              "content": "project-3/announcement/prod/8f4ba796dc89d501223962852cd5661e/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 14,
+          "tabId": 0,
+          "endTime": 1799092799,
+          "id": 268,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797174000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "星弦の観測「焔心を秘めし刀」",
+              "content": "project-3/announcement/prod/d9b07259914bf4ab37ab51d8ad6d6aa4/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 18,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 269,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "絆心の観測「孤剣は鞘へ」",
+              "content": "project-3/announcement/prod/a9863bf8409847e7d7477922e55858e2/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 17,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 270,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "ショップ新商品（12月17日）",
+              "content": "project-3/announcement/prod/7b1a22363bc65de3ce5634db380cca50/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 16,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 271,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「刃鳴散る！狩猟の祭典」",
+              "content": "project-3/announcement/prod/383e6a7778100ff39cd0758559088809/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 15,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 272,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「御霊の戦歌」",
+              "content": "project-3/announcement/prod/8952f145f71d08e3ddd521d6fa5cf9b7/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 14,
+          "tabId": 0,
+          "endTime": 1800129599,
+          "id": 273,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797346800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "12月17日メンテナンス終了および追加の更新内容のお知らせ",
+              "content": "project-3/announcement/prod/beac2aa67300fb48728af2a0ab916342/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 10,
+          "tabId": 1,
+          "endTime": 1799092799,
+          "id": 274,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 2,
+          "publishTime": 1797433200,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "確認されている不具合と対応状況について",
+              "content": "project-3/announcement/prod/050f72dd6d04561e72f79c31129c2207/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 12,
+          "tabId": 1,
+          "endTime": 1798124400,
+          "id": 276,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1797519600,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        }
+      ]
+    },
+    "extra": "",
+    "timestamp": 1797851462
+  },
+  "updatedAt": "2026-12-21T11:11:02.360+00:00"
+}

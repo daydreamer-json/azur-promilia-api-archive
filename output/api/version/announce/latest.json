@@ -544,7 +544,7 @@
           "meta": [
             {
               "title": "確認されている不具合と対応状況について",
-              "content": "project-3/announcement/prod/776a68bae02d02e91ee9f09029c0d1f6/index.html",
+              "content": "project-3/announcement/prod/050f72dd6d04561e72f79c31129c2207/index.html",
               "language": "jp"
             }
           ],
@@ -565,7 +565,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1797582351
+    "timestamp": 1797851462
   },
-  "updatedAt": "2026-12-18T08:25:51.592+00:00"
+  "updatedAt": "2026-12-21T11:11:02.360+00:00"
 }
