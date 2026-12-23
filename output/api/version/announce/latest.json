@@ -587,8 +587,8 @@
         {
           "meta": [
             {
-              "title": "【重要】ゲストアカウントの新規作成の一時停止について",
-              "content": "project-3/announcement/prod/38e682b3c736bb8b179b27c54d4892c4/index.html",
+              "title": "ゲストアカウントの新規作成の一時停止について",
+              "content": "project-3/announcement/prod/1c31877be5aa719679cfee85366831f7/index.html",
               "language": "jp"
             }
           ],
@@ -609,7 +609,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1798025754
+    "timestamp": 1798026080
   },
-  "updatedAt": "2026-12-23T11:35:55.064+00:00"
+  "updatedAt": "2026-12-23T11:41:20.403+00:00"
 }
