@@ -583,11 +583,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "【重要】ゲストアカウントの新規作成の一時停止について",
+              "content": "project-3/announcement/prod/38e682b3c736bb8b179b27c54d4892c4/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 0,
+          "tabId": 1,
+          "endTime": 1801321200,
+          "id": 280,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 1,
+          "publishTime": 1797951600,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1798024274
+    "timestamp": 1798025754
   },
-  "updatedAt": "2026-12-23T11:11:14.669+00:00"
+  "updatedAt": "2026-12-23T11:35:55.064+00:00"
 }
