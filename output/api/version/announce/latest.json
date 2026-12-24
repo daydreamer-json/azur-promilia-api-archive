@@ -627,11 +627,55 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "12月24日 アップデート完了のお知らせ",
+              "content": "project-3/announcement/prod/289159cb46c204f3efa529b21c50759d/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 15,
+          "tabId": 1,
+          "endTime": 1798642800,
+          "id": 281,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1798038000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "「武器工房」における装備の品質別獲得確率に関するご案内とお詫び",
+              "content": "project-3/announcement/prod/32f1049fe8cc0eef6dd6b5b415e8f983/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 14,
+          "tabId": 1,
+          "endTime": 1798642800,
+          "id": 283,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1798038000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1798101968
+    "timestamp": 1798108851
   },
-  "updatedAt": "2026-12-24T08:46:08.765+00:00"
+  "updatedAt": "2026-12-24T10:40:51.546+00:00"
 }
