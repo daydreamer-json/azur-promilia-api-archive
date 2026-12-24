@@ -605,11 +605,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「リリカの大作戦」",
+              "content": "project-3/announcement/prod/3f6454fcf694b30b9bf1320ab93ea950/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 19,
+          "tabId": 0,
+          "endTime": 1799092799,
+          "id": 282,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1798056000,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1798027866
+    "timestamp": 1798101968
   },
-  "updatedAt": "2026-12-23T12:11:06.325+00:00"
+  "updatedAt": "2026-12-24T08:46:08.765+00:00"
 }
