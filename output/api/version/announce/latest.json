@@ -671,11 +671,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "年末年始のカスタマーサポートおよび決済について",
+              "content": "project-3/announcement/prod/77002d29ba6b3c26586f54ad3d6e5a54/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 20,
+          "tabId": 1,
+          "endTime": 1799006400,
+          "id": 278,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1798426800,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1798108851
+    "timestamp": 1798426865
   },
-  "updatedAt": "2026-12-24T10:40:51.546+00:00"
+  "updatedAt": "2026-12-28T03:01:05.786+00:00"
 }
