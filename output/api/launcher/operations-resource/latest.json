@@ -9,6 +9,13 @@
           {
             "rows": [
               {
+                "link": "https://azurpromilia.jp/news/5552",
+                "publishTime": 1798426500000,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/22/fAPYSjZQ.png"],
+                "title": "年末年始のカスタマーサポートおよび決済について",
+                "typeLabel": "最新情報"
+              },
+              {
                 "link": "https://azurpromilia.jp/news/5437",
                 "publishTime": 1798025409995,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/23/YkeMztHX.png",
@@ -20,13 +27,6 @@
                 "publishTime": 1797191999157,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/17/gvaOtZzP.png",
                 "title": "12月17日メンテナンス終了および追加の更新内容のお知らせ",
-                "typeLabel": "最新情報"
-              },
-              {
-                "link": "https://azurpromilia.jp/news/5337",
-                "publishTime": 1796983200873,
-                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/ZU5yCoK_.png",
-                "title": "【12/14追記】一部スキルの修正とお詫び",
                 "typeLabel": "最新情報"
               }
             ],
@@ -35,6 +35,13 @@
           {
             "rows": [
               {
+                "link": "https://azurpromilia.jp/news/5552",
+                "publishTime": 1798426500000,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/22/fAPYSjZQ.png"],
+                "title": "年末年始のカスタマーサポートおよび決済について",
+                "typeLabel": "お知らせ"
+              },
+              {
                 "link": "https://azurpromilia.jp/news/5437",
                 "publishTime": 1798025409995,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/23/YkeMztHX.png",
@@ -46,13 +53,6 @@
                 "publishTime": 1797191999157,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/17/gvaOtZzP.png",
                 "title": "12月17日メンテナンス終了および追加の更新内容のお知らせ",
-                "typeLabel": "お知らせ"
-              },
-              {
-                "link": "https://azurpromilia.jp/news/5337",
-                "publishTime": 1796983200873,
-                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/ZU5yCoK_.png",
-                "title": "【12/14追記】一部スキルの修正とお詫び",
                 "typeLabel": "お知らせ"
               }
             ],
@@ -91,5 +91,5 @@
     "operations_resource_open": false,
     "time_interval": 5
   },
-  "updatedAt": "2026-12-23T11:31:25.496+00:00"
+  "updatedAt": "2026-12-28T02:55:37.816+00:00"
 }
