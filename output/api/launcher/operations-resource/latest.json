@@ -9,6 +9,13 @@
           {
             "rows": [
               {
+                "link": "https://azurpromilia.jp/news/5576",
+                "publishTime": 1798448399223,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/28/JjEO44pU.png"],
+                "title": "2027年1月4日(月)「新春公式生放送～Ver.1.1前夜祭スペシャル～」配信決定！",
+                "typeLabel": "最新情報"
+              },
+              {
                 "link": "https://azurpromilia.jp/news/5552",
                 "publishTime": 1798426500000,
                 "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/22/fAPYSjZQ.png"],
@@ -20,13 +27,6 @@
                 "publishTime": 1798025409995,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/23/YkeMztHX.png",
                 "title": "【重要】ゲストアカウントの新規作成の一時停止について",
-                "typeLabel": "最新情報"
-              },
-              {
-                "link": "https://azurpromilia.jp/news/5341",
-                "publishTime": 1797191999157,
-                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/17/gvaOtZzP.png",
-                "title": "12月17日メンテナンス終了および追加の更新内容のお知らせ",
                 "typeLabel": "最新情報"
               }
             ],
@@ -61,6 +61,13 @@
           {
             "rows": [
               {
+                "link": "https://azurpromilia.jp/news/5576",
+                "publishTime": 1798448399223,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/28/JjEO44pU.png"],
+                "title": "2027年1月4日(月)「新春公式生放送～Ver.1.1前夜祭スペシャル～」配信決定！",
+                "typeLabel": "ニュース"
+              },
+              {
                 "link": "https://azurpromilia.jp/news/5225",
                 "publishTime": 1795684722244,
                 "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png",
@@ -91,5 +98,5 @@
     "operations_resource_open": false,
     "time_interval": 5
   },
-  "updatedAt": "2026-12-28T02:55:37.816+00:00"
+  "updatedAt": "2026-12-28T09:01:07.903+00:00"
 }
