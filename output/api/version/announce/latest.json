@@ -323,28 +323,6 @@
         {
           "meta": [
             {
-              "title": "「塗山小玉・桃色うさぎの宴」の不具合について",
-              "content": "project-3/announcement/prod/7423cae21b5faa63ead87f18f253f1b6/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 8,
-          "tabId": 1,
-          "endTime": 1798642800,
-          "id": 263,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1796569200,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "開発チームからのお便り",
               "content": "project-3/announcement/prod/d8a49ad43cf7abc3b2298f43e23ab453/index.html",
               "language": "jp"
@@ -565,28 +543,6 @@
         {
           "meta": [
             {
-              "title": "確認されている不具合と対応状況について",
-              "content": "project-3/announcement/prod/ce6cb465158222cfd7187700c5ee2d70/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 14,
-          "tabId": 1,
-          "endTime": 1798642800,
-          "id": 279,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1797865200,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
               "title": "ゲストアカウントの新規作成の一時停止について",
               "content": "project-3/announcement/prod/541d4661f9784f3f70f6e5dfa98f3beb/index.html",
               "language": "jp"
@@ -624,50 +580,6 @@
           "hide": false,
           "showPosition": 0,
           "publishTime": 1798056000,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
-              "title": "12月24日 アップデート完了のお知らせ",
-              "content": "project-3/announcement/prod/289159cb46c204f3efa529b21c50759d/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 15,
-          "tabId": 1,
-          "endTime": 1798642800,
-          "id": 281,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1798038000,
-          "deviceType": [1, 2, 3, 4, 5, 6],
-          "announceType": 0,
-          "buildPipe": [1, 2, 3, 4, 5, 6]
-        },
-        {
-          "meta": [
-            {
-              "title": "「武器工房」における装備の品質別獲得確率に関するご案内とお詫び",
-              "content": "project-3/announcement/prod/32f1049fe8cc0eef6dd6b5b415e8f983/index.html",
-              "language": "jp"
-            }
-          ],
-          "name": "正式服",
-          "orderId": 14,
-          "tabId": 1,
-          "endTime": 1798642800,
-          "id": 283,
-          "type": 1,
-          "jumpId": "",
-          "hide": false,
-          "showPosition": 0,
-          "publishTime": 1798038000,
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
@@ -741,7 +653,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1798614353
+    "timestamp": 1798642882
   },
-  "updatedAt": "2026-12-30T07:05:53.538+00:00"
+  "updatedAt": "2026-12-30T15:01:22.086+00:00"
 }
