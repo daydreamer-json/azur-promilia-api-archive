@@ -649,11 +649,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "イベント「迎福の宵語り」",
+              "content": "project-3/announcement/prod/ad1ffc3e4079b9a661aede903764a966/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 21,
+          "tabId": 0,
+          "endTime": 1802721599,
+          "id": 286,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 0,
+          "publishTime": 1798646400,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1798642882
+    "timestamp": 1798646484
   },
-  "updatedAt": "2026-12-30T15:01:22.086+00:00"
+  "updatedAt": "2026-12-30T16:01:24.490+00:00"
 }
