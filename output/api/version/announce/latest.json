@@ -345,8 +345,8 @@
         {
           "meta": [
             {
-              "title": "『アズールプロミリア』開発チームからのお便り",
-              "content": "project-3/announcement/prod/c83ca0876c7917e7030b04b00864522e/index.html",
+              "title": "開発チームからのお便り",
+              "content": "project-3/announcement/prod/d8a49ad43cf7abc3b2298f43e23ab453/index.html",
               "language": "jp"
             }
           ],
@@ -719,7 +719,7 @@
       ]
     },
     "extra": "",
-    "timestamp": 1798475152
+    "timestamp": 1798605089
   },
-  "updatedAt": "2026-12-28T16:25:52.945+00:00"
+  "updatedAt": "2026-12-30T04:31:29.774+00:00"
 }
