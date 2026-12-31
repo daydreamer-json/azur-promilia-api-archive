@@ -1,0 +1,109 @@
+{
+  "req": {},
+  "rsp": {
+    "banner_loop": false,
+    "news_list": {
+      "code": 0,
+      "data": {
+        "news": [
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5607",
+                "publishTime": 1798719429934,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/31/QcFx-_pk.png",
+                "title": "Ver.1.1 アップデート情報まとめ",
+                "typeLabel": "最新情報"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5595",
+                "publishTime": 1798700399731,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/31/_2FINFMC.jpg"],
+                "title": "1月5日 アップデートに伴うメンテナンスのお知らせ",
+                "typeLabel": "最新情報"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5581",
+                "publishTime": 1798613970607,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/30/YTq38Wvq.png"],
+                "title": "開発チームからのお便り",
+                "typeLabel": "最新情報"
+              }
+            ],
+            "typeLabel": "最新情報"
+          },
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5595",
+                "publishTime": 1798700399731,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/31/_2FINFMC.jpg"],
+                "title": "1月5日 アップデートに伴うメンテナンスのお知らせ",
+                "typeLabel": "お知らせ"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5581",
+                "publishTime": 1798613970607,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/30/YTq38Wvq.png"],
+                "title": "開発チームからのお便り",
+                "typeLabel": "お知らせ"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5552",
+                "publishTime": 1798426500000,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/22/fAPYSjZQ.png"],
+                "title": "年末年始のカスタマーサポートおよび決済について",
+                "typeLabel": "お知らせ"
+              }
+            ],
+            "typeLabel": "お知らせ"
+          },
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5576",
+                "publishTime": 1798448399223,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/28/JjEO44pU.png"],
+                "title": "2027年1月4日(月)「新春公式生放送～Ver.1.1前夜祭スペシャル～」配信決定！",
+                "typeLabel": "ニュース"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5225",
+                "publishTime": 1795684722244,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/N420vCYc.png",
+                "title": "正式サービス開始！ 豪華報酬がもらえるリリース記念キャンペーンを多数実施！ ",
+                "typeLabel": "ニュース"
+              }
+            ],
+            "typeLabel": "ニュース"
+          },
+          {
+            "rows": [
+              {
+                "link": "https://azurpromilia.jp/news/5607",
+                "publishTime": 1798719429934,
+                "thumbnail": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/31/QcFx-_pk.png",
+                "title": "Ver.1.1 アップデート情報まとめ",
+                "typeLabel": "イベント"
+              },
+              {
+                "link": "https://azurpromilia.jp/news/5336",
+                "publishTime": 1796979300703,
+                "thumbnail": ["https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/9C8oFFTM.jpg"],
+                "title": "リリースを記念したオフラインイベントが池袋で開催！",
+                "typeLabel": "イベント"
+              }
+            ],
+            "typeLabel": "イベント"
+          }
+        ]
+      },
+      "message": "ok"
+    },
+    "notice_list": null,
+    "operations_banner_list": [],
+    "operations_resource_open": false,
+    "time_interval": 5
+  },
+  "updatedAt": "2026-12-31T12:21:13.265+00:00"
+}
