@@ -1,0 +1,17 @@
+{
+  "req": {},
+  "rsp": {
+    "version": "1.9.2",
+    "files": [
+      {
+        "url": "AZUPRO_JP_Gamelauncher-1.9.2-setup.exe",
+        "sha512": "N3DVCzRPvPykI1yJU2EU6agwrij8ZiBZKcpusxL5UTbBCe2VPwMZq8TfUPperD7TtqG92NEw8gBTH/GyomMJnw==",
+        "size": 217216408
+      }
+    ],
+    "path": "AZUPRO_JP_Gamelauncher-1.9.2-setup.exe",
+    "sha512": "N3DVCzRPvPykI1yJU2EU6agwrij8ZiBZKcpusxL5UTbBCe2VPwMZq8TfUPperD7TtqG92NEw8gBTH/GyomMJnw==",
+    "releaseDate": "2026-12-31T08:40:03.280Z"
+  },
+  "updatedAt": "2026-12-31T09:01:26.634+00:00"
+}

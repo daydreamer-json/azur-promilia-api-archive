@@ -1,17 +1,17 @@
 {
   "req": {},
   "rsp": {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "files": [
       {
-        "url": "AZUPRO_JP_Gamelauncher-1.9.1-setup.exe",
-        "sha512": "Wq98CfiMz4IBF6sZLimInw5s89e8iDIPj1OznLz7UgO2RWb9rmpqrwtzsuvY7kDmLvRyQWz+7b8BQYk8iLe6aw==",
-        "size": 217818256
+        "url": "AZUPRO_JP_Gamelauncher-1.9.2-setup.exe",
+        "sha512": "N3DVCzRPvPykI1yJU2EU6agwrij8ZiBZKcpusxL5UTbBCe2VPwMZq8TfUPperD7TtqG92NEw8gBTH/GyomMJnw==",
+        "size": 217216408
       }
     ],
-    "path": "AZUPRO_JP_Gamelauncher-1.9.1-setup.exe",
-    "sha512": "Wq98CfiMz4IBF6sZLimInw5s89e8iDIPj1OznLz7UgO2RWb9rmpqrwtzsuvY7kDmLvRyQWz+7b8BQYk8iLe6aw==",
-    "releaseDate": "2026-12-30T09:23:11.275Z"
+    "path": "AZUPRO_JP_Gamelauncher-1.9.2-setup.exe",
+    "sha512": "N3DVCzRPvPykI1yJU2EU6agwrij8ZiBZKcpusxL5UTbBCe2VPwMZq8TfUPperD7TtqG92NEw8gBTH/GyomMJnw==",
+    "releaseDate": "2026-12-31T08:40:03.280Z"
   },
-  "updatedAt": "2026-12-30T09:55:57.570+00:00"
+  "updatedAt": "2026-12-31T09:01:26.634+00:00"
 }
