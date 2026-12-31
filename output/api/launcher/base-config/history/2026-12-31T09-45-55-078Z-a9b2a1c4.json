@@ -1,0 +1,16 @@
+{
+  "req": {},
+  "rsp": {
+    "launcher_background_img": "https://launcher-pkg-azupro-jp.yo-star.com/prod/AZUPRO_JP/launcher_background_img/794bc729cf5682f946a4e1b8d5c0e8c8.png",
+    "launcher_background_img_crc64": "3311170948266317125",
+    "config_open": true,
+    "user_agreement": "https://azurpromilia.jp/terms/user",
+    "privacy_policy": "https://azurpromilia.jp/terms/privacy",
+    "copyright_information": "© Manjuu Co., Ltd. All rights reserved. © Yostar, Inc. All rights reserved.",
+    "notice_pop_open": true,
+    "notice_content": "<p>12/31アップデート内容</p><ul><li>インターネット接続エラーのポップアップ表示を一時停止、IPv6との互換性問題を修正しました。</li><li>一部のアンチウィルスソフトとの互換性問題の解消後、ネッットワーク診断機能を正式実装する予定。</li></ul>",
+    "exit_launcher_open": false,
+    "preload_desc": ""
+  },
+  "updatedAt": "2026-12-31T09:45:55.076+00:00"
+}
