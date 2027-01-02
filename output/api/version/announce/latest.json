@@ -671,11 +671,33 @@
           "deviceType": [1, 2, 3, 4, 5, 6],
           "announceType": 0,
           "buildPipe": [1, 2, 3, 4, 5, 6]
+        },
+        {
+          "meta": [
+            {
+              "title": "事前ダウンロードについて",
+              "content": "project-3/announcement/prod/394967e7ecd951eead5faa3295c87b3a/index.html",
+              "language": "jp"
+            }
+          ],
+          "name": "正式服",
+          "orderId": 23,
+          "tabId": 1,
+          "endTime": 1799006400,
+          "id": 288,
+          "type": 1,
+          "jumpId": "",
+          "hide": false,
+          "showPosition": 2,
+          "publishTime": 1798815600,
+          "deviceType": [1, 2, 3, 4, 5, 6],
+          "announceType": 0,
+          "buildPipe": [1, 2, 3, 4, 5, 6]
         }
       ]
     },
     "extra": "",
-    "timestamp": 1798729280
+    "timestamp": 1798897273
   },
-  "updatedAt": "2026-12-31T15:01:20.752+00:00"
+  "updatedAt": "2027-01-02T13:41:14.165+00:00"
 }
