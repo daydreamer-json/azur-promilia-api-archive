@@ -7,10 +7,10 @@
     "user_agreement": "https://azurpromilia.jp/terms/user",
     "privacy_policy": "https://azurpromilia.jp/terms/privacy",
     "copyright_information": "© Manjuu Co., Ltd. All rights reserved. © Yostar, Inc. All rights reserved.",
-    "notice_pop_open": true,
+    "notice_pop_open": false,
     "notice_content": "<p>12/31アップデート内容</p><ul><li>インターネット接続エラーのポップアップ表示を一時停止、IPv6との互換性問題を修正しました。</li><li>一部のアンチウィルスソフトとの互換性問題の解消後、ネッットワーク診断機能を正式実装する予定。</li></ul>",
     "exit_launcher_open": false,
     "preload_desc": ""
   },
-  "updatedAt": "2026-12-31T09:45:55.076+00:00"
+  "updatedAt": "2027-01-02T07:25:55.689+00:00"
 }
